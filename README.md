@@ -76,3 +76,7 @@ The pages and API have no login, and `ALLOWED_HOSTS` accepts any host. Restrict 
 - Model: XGBoost classifier, 79% accuracy on the NSL-KDD test set (`artifacts/reports/metrics.json`)
 
 **Limitation:** the model was trained on 41 features, but the form and sniffer supply only 5. The rest are filled with fixed defaults, so the accuracy above does not carry over to live predictions, and attacks can be reported as Normal.
+
+## 🙏 Credits
+
+Based on [ai-intrusion-detection-system](https://github.com/MNINS005/ai-intrusion-detection-system) by MNINS005.
